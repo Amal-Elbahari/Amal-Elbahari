@@ -11,9 +11,16 @@
 </p> 
 
 
-- 👨‍💻 As a software student, I'm constantly learning and exploring new technologies to improve my skills.
-- 💬 Ask me about my experience with JavaScript, Java, and c, or anything related to web development.
-- ⚡ Fun Fact: I'm a coffee enthusiast and my perfect day would start and end with a cup of coffee.
+- 👨‍💻 Data and Software Engineer, recently graduated from INSEA, specializing in AI Engineering and Business Intelligence.
+Throughout my studies, I built a strong foundation in software development, data engineering, and information systems. My final year project, conducted in partnership with DXC Technology Maroc, involved designing an intelligent analytics platform combining a multi-agent architecture, LLMs, and automated machine learning pipelines — covering everything from natural language data querying (NL2SQL) to predictive analytics, including data governance through a Lakehouse architecture.
+Technical skills:
+ ◦ Languages: Python, SQL, Java, JavaScript
+ ◦ AI & ML: LangChain, LangGraph, Azure OpenAI, scikit-learn, MLflow, Prompt Engineering
+ ◦ Data Engineering: DuckDB, PostgreSQL, MinIO, Lakehouse architecture, ETL/ELT
+ ◦ Development: FastAPI, React, Docker, REST APIs
+ ◦ BI & data analysis: dashboard design, business KPIs, data governance
+Passionate about data and digital transformation, I'm driven by projects where technical depth meets business impact.
+I'm actively looking for a Data Engineer or AI Engineer role. Let's connect if my profile could bring value to your team.
 
 
 
