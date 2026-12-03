@@ -51,7 +51,7 @@ A multi-agent platform for natural language data querying and predictive analyti
 ## 📫 Connect With Me
  
 - **LinkedIn:** [linkedin.com/in/amal-el-bahari](https://www.linkedin.com/in/amal-el-bahari/)
-- **Email:** [YOUR_EMAIL](amal.elbahari@gmail.com)
+- **Email:** [amal.elbahari@gmail.com](amal.elbahari@gmail.com)
  
 🤝 Feel free to connect and explore my projects!
  
